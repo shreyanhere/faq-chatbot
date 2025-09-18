@@ -1,0 +1,8 @@
+FastAPI
+uvicorn
+pydantic
+pandas
+chromadb
+sentence-transformers
+python-dotenv
+openai
